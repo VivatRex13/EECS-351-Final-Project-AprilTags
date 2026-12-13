@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 # File paths
-folder = Path(__file__).resolve().parent / "rotational_results"
+folder = Path(__file__).resolve().parent / "Results" / "Rotational" / "rotational_comparison"
 
 csv_file = folder / "results_rot_comparison.csv"
 out_file = folder / "rotational_noise_comparison.png"

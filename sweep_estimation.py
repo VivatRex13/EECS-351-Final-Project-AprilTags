@@ -13,9 +13,9 @@ from center_estimation import rotational_blur, estimate_rotation_center
 
 # Parameters
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-reference = ROOT + '/45_deg_roll_flat/sharp_midpoint.png'
-output = HERE + '/sweep_results/'
+ROOT = HERE
+reference = ROOT + '/DataSet/sharp_midpoint.png'
+output = ROOT + '/Results/Rotational/sweep_estimation/'
 max_size = 384
 search_fraction = 0.12
 n_angle = 1440

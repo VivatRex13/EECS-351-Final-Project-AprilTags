@@ -10,12 +10,12 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-folder = ROOT + '/45_deg_roll_flat/'
+ROOT = HERE
+folder = ROOT + '/DataSet/'
 reference = folder + 'sharp_midpoint.png'
 sweep_deg = 24
 noise = 10     
-output = HERE + f'/center_results_noise{noise}/'            # Noise stddev on 0-255 scale
+output = ROOT + f'/Results/Rotational/center_estimation_noise{noise}/'
 max_size = 384      # Resize for fast preliminary search
 K = 0.005    # Wiener SNR
 search_fraction = 0.12     # Search window as a fraction of image size

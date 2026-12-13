@@ -11,13 +11,13 @@ from skimage.restoration import richardson_lucy
 from pupil_apriltags import Detector
 
 # Repo root, so file_eval can be imported from this subfolder
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 from file_eval import eval_image, angle_error, detect_apriltag_angle
 
 # Define Parameters
-folder = ROOT + '/45_deg_roll_flat/'
-output = ROOT + '/Henry/rotational_results/'
+folder = ROOT + '/DataSet/'
+output = ROOT + '/Results/Rotational/rotational_comparison/'
 comp_image = 'roll_024deg.png'
 sweep_deg = 24
 sigma = list(range(0, 28, 2))               # Noise stddev
