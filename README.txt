@@ -42,7 +42,22 @@ deconvolution
   - Automates a search for deblurring parameters with real AprilTag images and compares each method based on successful AprilTag detection 
 
 Rotational Motion Deblurring
-...
+- deblurring_rot_comparison.py
+  - Converts the rotationally blurred image (DataSet/roll_024deg.png) to polar coordinates, where rotational blur becomes linear blur along the angle axis, then compares Wiener and Richardson-Lucy deconvolution across increasing noise levels using PSNR, SSIM, AprilTag detection, angle error, and computation time
+
+- graph_rot_data.py
+  - Plots the results of deblurring_rot_comparison.py to show how each method performs as noise increases
+
+- center_estimation.py
+  - Estimates the unknown center of rotation without using the sharp reference image by searching candidate centers and choosing the one whose restoration best reproduces the blurred image, then compares restoration quality using the image center, the estimated center, and the true center
+
+- center_sweep.py
+  - Tests how reliable the center estimate is across different sweep angles, noise levels, and true center positions, reporting the center error and the PSNR lost compared to using the true center
+
+- sweep_estimation.py
+  - Estimates the unknown sweep angle (blur magnitude) from the angular frequency spectrum of the blurred image, first with the center known and then with both the center and sweep angle unknown
+
+- Results for all rotational scripts are saved in Results/Rotational/
 
 Software Requirements
 - MATLAB with Image Processing Toolbox
