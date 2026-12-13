@@ -59,6 +59,10 @@ Rotational Motion Deblurring
 - file_eval.py
   - Uses skimage and pupil_apriltags to find the PSNR and SSIM of rotationally blurred AprilTags using the calculated location of the corners of the AprilTag
 
+- graph_data_wiener.py
+  - Uses file_eval functions to find the accuracy of a given set of blurred images given an input CSV file with the information in the following format:
+    - Noise Sigma, PSNR Blurred, SSIM Blurred, PSNR Restored, SSIM Restored, Angle Error Blurred, Angle Error Restored
+
 - Results for all rotational scripts are saved in Results/Rotational/
 
 Software Requirements
