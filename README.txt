@@ -6,7 +6,7 @@ Team Members
 - Anthony Trovato
 - Henry Westphal
 
-Webstie Link: https://sites.google.com/umich.edu/apriltagdeblurring?usp=sharing
+Website Link: https://sites.google.com/umich.edu/apriltagdeblurring?usp=sharing
 
 Project Overview - 
 In this project, our intent was to take images of synthetic and real AprilTags in different orientations and with different magnitudes of blurring, so that we could investigate different ways to restore AprilTag images affected by linear blur, rotational blur, and noise. With these results, wo would evaluate how each method preformed under the different conditions and to determine what isthe most effective way of improving the image quality, detection rate, and position accuracy while also taking into consideration the computation time.
@@ -29,8 +29,7 @@ Synthetic Image Generation
   - Generate synthetically blurred AprilTag images with various amounts of blur and blur directions such as horizontal, vertical, diagonal, opposite diagonal, and rotational blur
 
 - synthetic_img_deblurring.py
-  - Estimate the blur length and angle of synthetically blurred images and perform the Wiener and Richardson-Lucy 
-deconvolution
+  - Estimate the blur length and angle of synthetically blurred images and perform the Wiener and Richardson-Lucy deconvolution
 
 - linear_motion_comparison.py
  - Compares both the Wiener and Richardson-Lucy deconvolution methods with varying amounts of noise with PSNR, SSIM, and the position error
@@ -56,6 +55,9 @@ Rotational Motion Deblurring
 
 - sweep_estimation.py
   - Estimates the unknown sweep angle (blur magnitude) from the angular frequency spectrum of the blurred image, first with the center known and then with both the center and sweep angle unknown
+
+- file_eval.py
+  - Uses skimage and pupil_apriltags to find the PSNR and SSIM of rotationally blurred AprilTags using the calculated location of the corners of the AprilTag
 
 - Results for all rotational scripts are saved in Results/Rotational/
 
