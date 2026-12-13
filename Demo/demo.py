@@ -8,10 +8,10 @@ from pupil_apriltags import Detector
 from file_eval import eval_image
 
 # Define Parameters
-folder = 'AprilTag/BlurredAprilTags/'
-comp_image = 'horizontal_32pixel.png'
-ref = imread(folder + 'horizontal_0pixel.png', as_gray=True)
-blur_type = 'horizontal'                # 'horizontal', 'vertical', or 'diagonal'
+folder = 'EECS-351-Final-Project-AprilTags/Demo/'
+comp_image = 'diagonal_32pixel_demo.png'
+ref = imread(folder + 'diagonal_0pixel_demo.png', as_gray=True)
+blur_type = 'diagonal'                   # 'horizontal', 'vertical', or 'diagonal'
 motion_pixels = 32
 sigma = 5                                # Noise stddev
 K = 0.005                                # Wiener SNR
@@ -25,6 +25,7 @@ def deblur_image(img, motion_pixels, sigma, K):
 
     # Define Kernel for Wiener Deconvolution
     blurred_pixels = motion_pixels + 1
+
 
     if blur_type == 'horizontal':
         kernel = np.ones((1, blurred_pixels), dtype=np.float32) / blurred_pixels
