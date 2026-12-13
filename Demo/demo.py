@@ -6,9 +6,11 @@ from skimage.restoration import wiener
 from skimage.restoration import richardson_lucy
 from pupil_apriltags import Detector
 from file_eval import eval_image
+import os
 
 # Define Parameters
-folder = 'EECS-351-Final-Project-AprilTags/Demo/'
+HERE = os.path.dirname(os.path.abspath(__file__)) + '/'
+folder = HERE
 comp_image = 'diagonal_32pixel_demo.png'
 ref = imread(folder + 'diagonal_0pixel_demo.png', as_gray=True)
 blur_type = 'diagonal'                   # 'horizontal', 'vertical', or 'diagonal'
