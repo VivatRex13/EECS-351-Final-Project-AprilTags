@@ -11,6 +11,25 @@ Website Link: https://sites.google.com/umich.edu/apriltagdeblurring?usp=sharing
 Project Overview - 
 In this project, our intent was to take images of synthetic and real AprilTags in different orientations and with different magnitudes of blurring, so that we could investigate different ways to restore AprilTag images affected by linear blur, rotational blur, and noise. With these results, wo would evaluate how each method preformed under the different conditions and to determine what isthe most effective way of improving the image quality, detection rate, and position accuracy while also taking into consideration the computation time.
 
+Demo Instructions
+- The Demo folder has a demonstration of the Wiener and Richardson-Lucy deconvolution on a synthetically blurred AprilTag
+- To run, install the required Python libraries:
+    pip install numpy matplotlib scikit-image pupil-apriltags
+
+- Next, from the project main folder, run 
+    python Demo/demo.py
+
+- There are already default parameters set as follows
+    - Blur direction: Diagonal
+    - Motion blur length: 32 pixels
+    - Noise stdev: 5
+    - Wiener constant (K): 0.005
+    - Richardson-Lucy iterations: 20
+
+- The noise stdev, K, and iteration count can be changed at the top of demo.py
+
+- When the program runs, it will display a comparison of the original, blurred, Wiener restored, and Richardson-Lucy restored images, along with their performance metrics. 
+
 Restoration Methods
 Methods explored
 - Wiener deconvolution
