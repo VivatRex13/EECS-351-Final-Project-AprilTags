@@ -18,6 +18,13 @@ def angle_error(est, true):
     diff_wrapped = (est - true + 180) % 360 - 180
     return abs(diff_wrapped)
 
+# AprilTag Detection and Center Estimation
+def detect_apriltag_center(detector, img):
+    tags = detector.detect(img)
+    if len(tags) == 0:
+        return None  # No tag detected
+    return np.array(tags[0].center)
+
 # AprilTag Detection and Angle Estimation
 def detect_apriltag_angle(detector, img):
     # Detect AprilTag
