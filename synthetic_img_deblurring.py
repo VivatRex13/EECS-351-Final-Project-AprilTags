@@ -10,7 +10,7 @@ from skimage.metrics import structural_similarity
 from pupil_apriltags import Detector
 
 # Define Parameters
-folder = 'AprilTag/BlurredAprilTags/'
+folder = 'DataSet/'
 comp_image = 'opp_diagonal_32pixel.png'
 ref_image = 'opp_diagonal_0pixel.png'
 motion_lengths = range(2, 121, 2)

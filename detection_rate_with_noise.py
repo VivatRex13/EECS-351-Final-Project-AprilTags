@@ -7,7 +7,7 @@ from skimage.restoration import richardson_lucy
 from pupil_apriltags import Detector
 
 # Define Parameters
-folder = 'AprilTag/BlurredAprilTags/'
+folder = 'DataSet/'
 motion_lengths = [0, 8, 16, 32, 48, 64, 96, 128]
 blur_types = ['horizontal', 'vertical', 'diagonal', 'opp_diagonal']
 blur_angles = [0, 90, 45, 135]

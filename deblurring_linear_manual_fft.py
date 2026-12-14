@@ -7,8 +7,8 @@ from pupil_apriltags import Detector
 from file_eval import eval_image, detect_apriltag_center
 
 # Define Parameters
-folder = 'BlurredAprilTags/'
-comp_image = 'horizontal_32pixel.png'
+folder = 'DataSet/'
+comp_image = 'horizontal_0pixel.png'
 
 ref = imread(folder + 'sharp_tag.png', as_gray=True) #loads sharp image
 

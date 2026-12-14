@@ -9,7 +9,7 @@ from skimage.restoration import richardson_lucy
 from pupil_apriltags import Detector
 
 # define parameters
-folder = 'AprilTag/realblur/'
+folder = 'DataSet/'
 comp_image = 'test50.jpg'
 true_id = 0
 
