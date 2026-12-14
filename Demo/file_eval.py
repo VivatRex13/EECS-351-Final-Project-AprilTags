@@ -18,6 +18,17 @@ def angle_error(est, true):
     diff_wrapped = (est - true + 180) % 360 - 180
     return abs(diff_wrapped)
 
+# AprilTag Detection and Center Estimation
+def detect_apriltag_center(detector, img):
+    # Detect AprilTag
+    tags = detector.detect(img)
+
+    if len(tags) == 0:
+        return None  # No tag detected
+
+    # Assuming only one tag is present, return the first detected tag's center
+    return np.array(tags[0].center)
+
 # AprilTag Detection and Angle Estimation
 def detect_apriltag_angle(detector, img):
     # Detect AprilTag
@@ -56,29 +67,29 @@ if __name__ == "__main__":
     vel_tr = 0
 
     # Select Folder
-    folder = '45_deg_roll_flat/'
+    folder = 'DataSet/'
     angle = 45
 
     # Reference Image as greyscale
     ref = imread(folder + 'sharp_midpoint.png', as_gray=True)
 
     # Comparison Image (Replace with Deblurred Image as needed)
-    comp_image = 'linear_008px.png'
+    comp_image = 'roll_024deg.png'
     img = imread(folder + comp_image, as_gray=True)
 
     # Compare images PSNR and SSIM
-    psnr,ssim = eval_image(ref,img)
+    psnr, ssim = eval_image(ref, img)
 
     # Detect AprilTag and estimate rotation angle
     detector = Detector(families='tag36h11')
 
     angle_est = detect_apriltag_angle(detector, img)
 
-    print('PSNR:',psnr)
-    print('SSIM:',ssim)
+    print('PSNR:', psnr)
+    print('SSIM:', ssim)
 
     # Print angle error
-    if (angle_est == None):
+    if angle_est is None:
         print('AprilTag not detected')
     else:
         print('Angle Error:', angle_error(angle_est, angle))

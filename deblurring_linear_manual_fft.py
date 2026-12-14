@@ -8,9 +8,9 @@ from file_eval import eval_image, detect_apriltag_center
 
 # Define Parameters
 folder = 'DataSet/'
-comp_image = 'horizontal_0pixel.png'
+comp_image = 'horizontal_32pixel.png'
 
-ref = imread(folder + 'sharp_tag.png', as_gray=True) #loads sharp image
+ref = imread(folder + 'horizontal_0pixel.png', as_gray=True) #loads sharp image
 
 #check to see if the ref range is [0 1] and if it is scale it to [0 255]
 if ref.max() <= 1:
