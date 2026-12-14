@@ -82,6 +82,12 @@ Rotational Motion Deblurring
   - Uses file_eval functions to find the accuracy of a given set of blurred images given an input CSV file with the information in the following format:
     - Noise Sigma, PSNR Blurred, SSIM Blurred, PSNR Restored, SSIM Restored, Angle Error Blurred, Angle Error Restored
 
+-deblurring_linear_manual_fft.py
+    -wiener deconvolution using known center (239.5,239.5) with a manual fft
+
+-graph_linear_data.py
+ graphing deconvolution results for manual fft deblur
+
 - Results for all rotational scripts are saved in Results/Rotational/
 
 Software Requirements
