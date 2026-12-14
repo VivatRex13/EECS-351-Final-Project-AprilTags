@@ -8,6 +8,9 @@ Team Members
 
 Website Link: https://sites.google.com/umich.edu/apriltagdeblurring?usp=sharing
 
+Virtual Environment:
+Run command ".venv\Scripts\Activate.ps1" in the command terminal to activate the venv with the necessary libraries
+
 Project Overview - 
 In this project, our intent was to take images of synthetic and real AprilTags in different orientations and with different magnitudes of blurring, so that we could investigate different ways to restore AprilTag images affected by linear blur, rotational blur, and noise. With these results, wo would evaluate how each method preformed under the different conditions and to determine what isthe most effective way of improving the image quality, detection rate, and position accuracy while also taking into consideration the computation time.
 
